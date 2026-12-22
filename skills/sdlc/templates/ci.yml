@@ -110,6 +110,7 @@ jobs:
           # qa-ui for a UI spec and security-reviewer when it ran, e.g.
           # REQUIRE_REVIEWS: "tech-lead-reviewer qa-logic qa-ui security-reviewer"
           # The default fails a trivial-track PR, which has no reviews: set REQUIRE_REVIEWS: "" for it.
+          # Push the reviews with the code (commands/gate.md step 5): a push without them is red here.
           REQUIRE_REVIEWS: "tech-lead-reviewer qa-logic"
         run: |
           if [ -z "$SPEC" ]; then

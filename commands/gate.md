@@ -23,4 +23,6 @@ Run **only phase 6 (QA / Review)** of the `sdlc` skill on the current branch or 
 
 4. **Rerun `check-gate`** with the step 1 command plus `--require-review tech-lead-reviewer --require-review qa-logic`, and `--require-review qa-ui` for a UI spec, `--require-review security-reviewer` when it ran. Never declare a pass without exit 0 — quote its output line. A green gate merges with no sign-off; only B items (prod deploy, money, destructive data ops — see `docs/gates.md`) stop for the human.
 
+5. **Push once, after step 4 exits 0: the code and the review files together.** CI's `gate` runs the same `check-gate --require-review …`, and a review counts only when its `Scope:` is the pushed head or a commit that differs from it only under `docs/`. If you push before the reviews exist, CI goes red for a reason that is not a defect. Pushing the review commit afterward then re-runs the whole suite on code that has not changed. If CI still fails after the push, the fix is a new commit: get it re-reviewed (step 3), then push it.
+
 Scope: $ARGUMENTS

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.4
+
+- `commands/gate.md` step 5: push once, after `check-gate` exits 0 locally, with the code and the review files together. CI's `gate` requires each review's `Scope:` at the pushed head (or a docs-only ancestor); pushing code first made the CI gate red until the reviews landed, and the review push re-ran the whole suite on unchanged code. Template `ci.yml` points at the step.
+
 ## 0.3.3
 
 - The one-time model question uses the harness's structured-choice prompt (Claude Code: `AskUserQuestion`) with the suggested table, a stronger and a cheaper variant, and free text; it rides along with another question or comes at the end of a finished turn, so it never stops work. An answer to another question does not count as confirming models.
