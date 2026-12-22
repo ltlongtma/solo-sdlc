@@ -1,6 +1,6 @@
 # Phase 6 — QA / Review
 
-**Follow `commands/gate.md`.** It is the procedure: `check-gate` first, reviewers in parallel, fixes by a fresh implementer, re-review by the reviewer who raised the finding, `check-gate` exit 0 to pass. It is not repeated here.
+**Follow `commands/gate.md`.** It is the procedure: `check-gate` first, reviewers in parallel, fixes by a fresh implementer, re-review by the reviewer who raised the finding, `check-gate` exit 0 to pass, then one push of code + reviews. It is not repeated here.
 
 - **Artifact:** PR + review files in `docs/reviews/` + `docs/qa/ledger.tsv` (UI specs) + an ADR for every place the code diverges from the spec.
 - **Reviewers (fresh context each):**
