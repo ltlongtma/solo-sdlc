@@ -167,6 +167,14 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 Issues and PRs welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). The most useful contribution is a real session where the process failed you: which phase, what the agent did, what you expected. Process rules are behavior-shaping prompts, so changes need evidence from actual use, not just a tidier wording.
 
+## Sponsor
+
+solo-sdlc is free. If it saves you time, you can support the author by bank transfer: scan the code with any Vietnamese banking app (VietQR).
+
+<img src=".github/donate-vietqr.svg" alt="VietQR Techcombank 8867866786 LUU TU LONG" width="240">
+
+Techcombank · account **8867866786** · LUU TU LONG
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
